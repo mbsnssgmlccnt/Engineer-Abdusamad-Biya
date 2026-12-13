@@ -5,7 +5,7 @@ const STORAGE_KEY = "ab_portfolio_projects_v1";
 const PROFILE_KEY = "ab_portfolio_profile_v1";
 
 // Demo password. This is NOT secure authentication.
-const DEMO_PASSWORD = "plan2026";
+const DEMO_PASSWORD = "plan2027";
 
 let projects = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
 let profile = JSON.parse(localStorage.getItem(PROFILE_KEY) || "{}");
